@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_new"
+        android:title="NEW" />
+    <item
+        android:id="@+id/popup_open"
+        android:title="OPEN" />
+    <item
+        android:id="@+id/popup_share"
+        android:title="SHARE" />
+</menu>

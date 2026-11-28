@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MenuSamples</string>
+    <string name="descr_popup_button">Open popup menu</string>
+    <string name="popup_hint">Tap the dots to open a popup menu</string>
+    <string name="context_hint">Long-press me to open a context menu</string>
+    <string name="context_header">Choose an action</string>
+</resources>
